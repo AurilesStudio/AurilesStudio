@@ -20,9 +20,9 @@
   "del": 12
  },
  "AurilesStudio/OnePieceDB": {
-  "commits": 16,
-  "add": 11576,
-  "del": 630
+  "commits": 18,
+  "add": 13669,
+  "del": 1588
  },
  "AurilesStudio/AURIA-OS": {
   "commits": 230,
@@ -30,9 +30,9 @@
   "del": 22895
  },
  "AurilesStudio/Auri-Tracker": {
-  "commits": 24,
-  "add": 24798,
-  "del": 4818
+  "commits": 26,
+  "add": 26089,
+  "del": 5343
  },
  "AurilesStudio/Auriforce": {
   "commits": 53,
@@ -95,8 +95,8 @@
   "del": 1831
  },
  "AurilesStudio/Havre-Sac": {
-  "commits": 47,
-  "add": 16258,
-  "del": 1642
+  "commits": 49,
+  "add": 16272,
+  "del": 1649
  }
 }
