@@ -5,9 +5,9 @@
   "del": 264
  },
  "AurilesStudio/auriles-studio": {
-  "commits": 621,
-  "add": 180373,
-  "del": 53275
+  "commits": 634,
+  "add": 183071,
+  "del": 55189
  },
  "AurilesStudio/Aurionman": {
   "commits": 26,
@@ -95,8 +95,13 @@
   "del": 1831
  },
  "AurilesStudio/Havre-Sac": {
-  "commits": 49,
-  "add": 16272,
-  "del": 1649
+  "commits": 50,
+  "add": 17051,
+  "del": 1854
+ },
+ "AurilesStudio/Auriles-Launcher": {
+  "commits": 33,
+  "add": 12490,
+  "del": 1223
  }
 }
